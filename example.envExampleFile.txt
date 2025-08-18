@@ -1,0 +1,5 @@
+         // set the prefered port   
+PORT=1504   
+    
+       // set the connection string
+CONNECTION=mongodb+srv://<Your UserName>:1.<Your UserPassword>@YourClusterName.jtlefa7.mongodb.net/?retryWrites=true&w=majority&appName=YourClusterName

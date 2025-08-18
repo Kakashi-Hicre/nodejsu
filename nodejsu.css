@@ -16,18 +16,52 @@ color: #ffffff;
     padding: 10px;
     background-image: linear-gradient(155deg, skyblue, darkblue);   
 }
-/* #div2{
+ #userForm{
+    margin: 50px;
+    background-color: rgba(214, 230, 245, 0.911);
+    padding: 10px;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    width: 375px;
+ }
+ #name{
+    display: block;
+    border-radius: 3px;
+    height: 35px;
+    font-size: 1.2rem;
     width: 350px;
-    height: 350px;
-    margin-left: 100px;
-    margin-top: 50px;
-    background-color: #ccf8df;
-    border: 3px, solid, #014601 ;
-    border-radius: 15px;
-} */
-
-
-
+    padding-left: 5px;
+    color: #030349;
+    margin-bottom: 20px;
+    background-color: aliceblue;
+     border: 1px solid #0909fd;
+ }
+ #role{
+    display: block;
+    border-radius: 3px;
+    height: 35px;
+    width: 350px;
+    color: #030349;
+    font-size: 1.2em;
+    padding-left: 5px;
+    background-color: aliceblue;
+    margin-bottom: 15px;
+     border: 1.7px solid #0505ff;
+ }
+#submit{
+    margin-left: 120px;
+    background-image: linear-gradient(155deg,  #1c1ceb, #03163f) ;
+    border: 1px solid rgb(5, 6, 70);
+    color: aliceblue;
+    height: 50px;
+    font-size: 1em;
+    width: 100px;
+    text-align: center;
+    border-radius: 7px;
+}
+#submit:hover{
+         background-image: linear-gradient(155deg,  #03163f, #1c1ceb) ;
+}
 
 
 
