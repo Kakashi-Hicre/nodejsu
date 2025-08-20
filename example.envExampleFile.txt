@@ -1,3 +1,5 @@
+// save the env file as ".env" and add these two
+
          // set the prefered port   
 PORT=1504   
     
